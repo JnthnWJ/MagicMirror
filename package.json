@@ -108,7 +108,7 @@
 		"stylelint-prettier": "^5.0.2"
 	},
 	"optionalDependencies": {
-		"electron": "^32.2.7"
+		"electron": "^39.8.4"
 	},
 	"engines": {
 		"node": ">=20.18.1 <21 || >=22"
